@@ -15,5 +15,6 @@ Open `review.html` for a visual table of contents.
 - Imagery uses Unsplash URLs as placeholders.
 - Copy has been tightened for conversion-focused elegance.
 - Added cinematic overlays, split layouts, collage sections, package cards, timeline strip, and testimonial cards.
-- Improved mobile stacking and simplified nav patterns for smaller screens.
-- Forest/fairy vibe alignment pass: evergreen/teal palette, misty neutrals, woodland imagery, and forest-forward copy.
+- Improved mobile stacking, CTA clarity, and simplified nav patterns for smaller screens.
+- Lookbook v4 polish pass: stronger fairytale forest storytelling across all 12 sections, refined art-direction copy, and smoother section-to-section pacing.
+- Review grid upgraded with chapter tags, descriptive labels, and improved focus states for usability.

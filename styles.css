@@ -600,6 +600,7 @@ h3 {
   background: rgba(12, 20, 18, 0.72);
   border: 1px solid rgba(255, 255, 255, 0.12);
   text-decoration: none;
+  display: block;
   transition: transform 0.4s ease, border 0.4s ease;
 }
 
@@ -608,11 +609,31 @@ h3 {
   border-color: rgba(74, 162, 135, 0.6);
 }
 
+.review-card:focus-visible {
+  outline: 2px solid rgba(74, 162, 135, 0.9);
+  outline-offset: 4px;
+}
+
 .review-thumb {
   height: 160px;
   background-image: var(--tile-image);
   background-size: cover;
   background-position: center;
+  position: relative;
+}
+
+.review-tag {
+  position: absolute;
+  left: 1rem;
+  top: 1rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(10, 18, 16, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ivory);
 }
 
 .review-meta {
@@ -630,6 +651,13 @@ h3 {
 .review-meta p {
   margin-top: 0.4rem;
   font-size: 0.95rem;
+}
+
+.review-meta small {
+  display: block;
+  margin-top: 0.4rem;
+  color: rgba(238, 243, 238, 0.7);
+  font-size: 0.8rem;
 }
 
 @media (max-width: 1100px) {
@@ -697,6 +725,16 @@ h3 {
 
   .panel__media {
     min-height: 280px;
+  }
+
+  .cta-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
   }
 
   .quote-block {
